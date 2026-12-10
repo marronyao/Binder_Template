@@ -1,4 +1,4 @@
-# Computational neuroscience Binder template
+# Computational Neuroscience Binder Template
 
 Estimate the firing rate of a synthetic spike train in [the example notebook](notebooks/spike-train.ipynb). The example runs without external data.
 
